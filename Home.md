@@ -59,7 +59,6 @@ January 2016 – Present Toronto, Ontario, Canada
 Highly dedicated and skilled Professional with an exceptional record of digital electronic media Network. Adept at perceiving individual Self Starter, Motivated ‘ unique skin tone and corresponding Creative needs and recommending products accordingly. Work well independently or as part of a Creative professional Crew.
 
 Office Administrator
-Sahar-tv Network
 ![Sahar-TV Network](http://www.mamanzaytv.com/)
 
 January 2016 – Toronto, Ontario, Canada
